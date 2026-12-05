@@ -117,20 +117,3 @@ ApiResponse::success(result)
 ```
 
 ---
-
-## Multi-Tenancy Strategy
-
-**الحالة الراهنة:** `institution_id` موجود في `academic_students`
-
-**المرحلة القادمة:** TenantMiddleware يحل الـ institution_id ويربطه بـ IoC Container، وكل Repository يطبق Global Scope تلقائياً.
-
-```php
-// المستقبل
-class EloquentStudentRepository implements StudentRepositoryInterface
-{
-    public function all(): Collection
-    {
-        return EloquentStudent::forTenant(app('tenant.id'))->get();
-    }
-}
-```
