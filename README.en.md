@@ -45,7 +45,9 @@ The platform architecture is organized around 14 domain modules:
 
 Together, these domains establish a clear foundation for the platform's academic, personal, and professional services.
 
-### Main product areas
+### Platform domains
+
+The platform brings together the following areas within a modular architecture:
 
 - **Academic journey:** student information, courses, plans, enrollment, grades, and progress.
 - **Personal productivity:** tasks, goals, reminders, calendar, assignments, exams, and projects.
@@ -53,7 +55,7 @@ Together, these domains establish a clear foundation for the platform's academic
 - **Student services:** service catalog, requests, documents, knowledge base, and FAQs.
 - **Smart assistant:** conversations, history, suggestions, and a configurable OpenAI integration.
 - **Notifications:** application notifications connected to events and service workflows.
-- **Analytics, administration, and community:** separate domains in the modular design, with implementation maturity varying by area.
+- **Analytics, administration, and community:** dedicated domains for insight, platform governance, and student engagement.
 
 ## 3. Architecture and design
 
