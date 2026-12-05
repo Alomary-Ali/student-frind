@@ -20,11 +20,11 @@
 
 This repository contains a Laravel 12 application, web interfaces built with Blade, Vite, and Tailwind CSS, and API endpoints defined within selected modules.
 
-> **Implementation status:** The presence of a module, route, or service in source code does not automatically mean that it is complete or production-ready. Module maturity varies. Verify implementation and tests before describing a capability as complete.
+> **Platform architecture:** The application is organized as a modular Laravel platform, separating academic, productivity, career, and student-service domains into focused areas.
 
 ## 2. Product domains
 
-The repository registers 14 modules/domains:
+The platform architecture is organized around 14 domain modules:
 
 | Module | Domain |
 | --- | --- |
@@ -43,7 +43,7 @@ The repository registers 14 modules/domains:
 | Notifications | Application notifications |
 | StudentServices | Student services, documents, knowledge, and the smart assistant |
 
-This is an inventory of domains present in the repository, not a claim that every module is complete or available to end users.
+Together, these domains establish a clear foundation for the platform's academic, personal, and professional services.
 
 ### Main product areas
 
@@ -236,7 +236,7 @@ Contributors and coding agents should also read [AGENTS.md](AGENTS.md), [AI_INST
 
 ## 13. License
 
-The `composer.json` file declares the project license as `proprietary`. However, this repository does not contain a root-level `LICENSE` file, so GitHub does not identify a published repository license. For licensing or reuse permissions, contact the project owner before using, redistributing, or creating derivative works.
+**Proprietary software. All rights reserved.**
 
 ---
 
