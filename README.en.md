@@ -236,7 +236,7 @@ Contributors and coding agents should also read [AGENTS.md](AGENTS.md), [AI_INST
 
 ## 13. License
 
-The composer.json file declares this project as **Proprietary**. Reuse, redistribution, and derivative works require explicit authorization from the project owner.
+The `composer.json` file declares the project license as `proprietary`. However, this repository does not contain a root-level `LICENSE` file, so GitHub does not identify a published repository license. For licensing or reuse permissions, contact the project owner before using, redistributing, or creating derivative works.
 
 ---
 
